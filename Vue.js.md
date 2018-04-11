@@ -11,6 +11,17 @@
 * [Wrapping things up](#wrapping-things-up)
 
 ## Installation
+Let's start by installing Vue CLI to to make it easier for us to initiate a new Vue.js project
+
+```
+npm install -g @vue/cli
+# or 
+yarn global add @vue/cli
+```
+Then start by creating a new app, let's call it todos-app
+```
+vue create todos-app
+```
 ## App Structure
 ## Now let's implement this structure..HTML
 ## Styling our todos
